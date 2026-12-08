@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>André Indica — Achados, Cupons e Ofertas no WhatsApp e Telegram</title>
+  <meta
+    name="description"
+    content="Pare de pagar caro. Os melhores achados, cupons e ofertas selecionados pelo André direto no seu WhatsApp e Telegram, 100% grátis."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <!-- Primary Navigation -->
+  <header class="primary-nav" id="topo">
+    <div class="container primary-nav__inner">
+      <a href="#topo" class="brand-logo" aria-label="André Indica - Página inicial">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <span class="brand-logo__square"></span>
+        </span>
+        <span class="brand-logo__text">
+          <strong>ANDRÉ</strong><span>INDICA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav__menu" aria-label="Navegação principal">
+        <a href="#grupos" class="nav-link">Grupos</a>
+        <a href="#achados" class="nav-link">Últimos achados</a>
+        <a href="#duvidas" class="nav-link">Dúvidas</a>
+      </nav>
+
+      <div class="primary-nav__actions">
+        <a href="#grupos" class="nav-action-link">Ver os grupos</a>
+        <a
+          href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+          data-group="geral"
+          data-channel="whatsapp"
+        >
+          Entrar agora
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="mobile-drawer__panel">
+        <div class="container mobile-drawer__inner">
+          <p class="mobile-drawer__eyebrow">
+            <span class="status-square" aria-hidden="true"></span>
+            NAVEGAÇÃO · ANDRÉ INDICA
+          </p>
+
+          <nav class="mobile-drawer__nav" aria-label="Menu mobile">
+            <a href="#grupos" class="mobile-drawer__link">
+              <span>
+                <strong>Ver os grupos</strong>
+                <small>WhatsApp e Telegram oficiais</small>
+              </span>
+              <span class="mobile-drawer__arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#achados" class="mobile-drawer__link">
+              <span>
+                <strong>Últimos achados</strong>
+                <small>Ofertas atualizadas em tempo real</small>
+              </span>
+              <span class="mobile-drawer__arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#duvidas" class="mobile-drawer__link">
+              <span>
+                <strong>Dúvidas frequentes</strong>
+                <small>Como funcionam os grupos</small>
+              </span>
+              <span class="mobile-drawer__arrow" aria-hidden="true">→</span>
+            </a>
+          </nav>
+
+          <div class="mobile-drawer__footer">
+            <p class="mobile-drawer__cta-label">ENTRE GRATUITAMENTE</p>
+            <div class="mobile-drawer__ctas">
+              <a
+                href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                data-group="geral"
+                data-channel="whatsapp"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+                Entrar no WhatsApp
+              </a>
+              <a
+                href="https://t.me/Nitro_Tech_1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-on-dark"
+                data-group="geral"
+                data-channel="telegram"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                </svg>
+                Entrar no Telegram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Chapter (Black Canvas) -->
+    <section class="hero-card-dark" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-intro">
+          <p class="eyebrow eyebrow--dark">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            ACHADOS, CUPONS E OFERTAS
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            Pare de <span class="text-accent">pagar caro!</span>
+          </h1>
+          <p class="hero-subtitle">
+            Os melhores achados do André,<br />
+            direto no seu celular.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <div class="hero-ctas">
+            <a
+              href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg hero-btn"
+              data-group="geral"
+              data-channel="whatsapp"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              Entrar no WhatsApp
+            </a>
+
+            <a
+              href="https://t.me/Nitro_Tech_1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline-on-dark btn-lg hero-btn"
+              data-group="geral"
+              data-channel="telegram"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+              </svg>
+              Prefiro Telegram
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="hero-trust__checks">
+              <span>✓ Grátis</span>
+              <span>✓ Saia quando quiser</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual (Imagem oficial André Indica) -->
+        <div class="hero-visual">
+          <div class="hero-media">
+            <img
+              src="img/andre.jpg"
+              alt="André apresentando os achados, cupons e ofertas de tecnologia do André Indica"
+              class="hero-media__img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Strip -->
+    <section class="store-strip" aria-label="Lojas monitoradas">
+      <div class="container store-strip__inner">
+        <p class="store-strip__label">Ofertas de lojas que você conhece</p>
+        <div class="store-strip__list">
+          <div class="store-pill">
+            <img src="img/lojas/shopee.png" alt="Logo Shopee" class="store-pill__logo" />
+            <span>Shopee</span>
+          </div>
+          <div class="store-pill">
+            <img src="img/lojas/aliexpress.png" alt="Logo AliExpress" class="store-pill__logo" />
+            <span>AliExpress</span>
+          </div>
+          <div class="store-pill">
+            <img src="img/lojas/amazon.png" alt="Logo Amazon" class="store-pill__logo" />
+            <span>Amazon</span>
+          </div>
+          <div class="store-pill">
+            <img src="img/lojas/magalu.jpg" alt="Logo Magalu" class="store-pill__logo" />
+            <span>Magalu</span>
+          </div>
+          <div class="store-pill">
+            <img src="img/lojas/mercado%20livre.png" alt="Logo Mercado Livre" class="store-pill__logo" />
+            <span>Mercado Livre</span>
+          </div>
+          <div class="store-pill">
+            <img src="img/lojas/kabum.png" alt="Logo KaBuM!" class="store-pill__logo" />
+            <span>KaBuM!</span>
+          </div>
+          <div class="store-pill">
+            <img src="img/lojas/terabyte.jpg" alt="Logo Terabyte" class="store-pill__logo" />
+            <span>Terabyte</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Groups Section (Light Paper Canvas) -->
+    <section class="section section--canvas" id="grupos" aria-labelledby="grupos-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">CANAIS OFICIAIS ANDRÉ INDICA</p>
+          <h2 id="grupos-title" class="section-title">Escolha onde quer receber.</h2>
+          <p class="section-subtitle">
+            Todas as promoções, cupons, placas de vídeo, TVs, notebooks e periféricos reunidos nos
+            nossos dois grupos oficiais.
+          </p>
+        </div>
+
+        <div class="groups-grid">
+          <!-- Group 1: WhatsApp Oficial -->
+          <article class="group-card group-card--channel">
+            <span class="corner-square" aria-hidden="true"></span>
+            <div class="group-card__top">
+              <div class="group-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+              </div>
+              <span class="badge-tag">WHATSAPP · OFICIAL</span>
+            </div>
+
+            <div class="group-card__content">
+              <h3 class="group-card__title">Grupo André Indica no WhatsApp</h3>
+              <p class="group-card__desc">
+                Receba os melhores achados, cupons exclusivos e quedas de preço em tempo real direto
+                no seu WhatsApp.
+              </p>
+              <div class="group-card__topics">
+                <span class="badge-tag">Hardware &amp; GPU</span>
+                <span class="badge-tag">Cupons</span>
+                <span class="badge-tag">TVs &amp; Monitores</span>
+                <span class="badge-tag">Notebooks &amp; Tech</span>
+              </div>
+              <a
+                href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary group-card__cta"
+                data-group="geral"
+                data-channel="whatsapp"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+                Entrar no grupo do WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Group 2: Telegram Oficial -->
+          <article class="group-card group-card--channel">
+            <span class="corner-square" aria-hidden="true"></span>
+            <div class="group-card__top">
+              <div class="group-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                </svg>
+              </div>
+              <span class="badge-tag">TELEGRAM · OFICIAL</span>
+            </div>
+
+            <div class="group-card__content">
+              <h3 class="group-card__title">Grupo André Indica no Telegram</h3>
+              <p class="group-card__desc">
+                Alertas instantâneos de tecnologia, promoções e cupons com histórico completo de
+                ofertas e zero limite de participantes.
+              </p>
+              <div class="group-card__topics">
+                <span class="badge-tag">Placas de vídeo</span>
+                <span class="badge-tag">Periféricos</span>
+                <span class="badge-tag">Histórico aberto</span>
+                <span class="badge-tag">Cupons rápidos</span>
+              </div>
+              <a
+                href="https://t.me/Nitro_Tech_1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline group-card__cta"
+                data-group="geral"
+                data-channel="telegram"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                </svg>
+                Entrar no grupo do Telegram
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Deals Section -->
+    <section class="section section--soft" id="achados" aria-labelledby="achados-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">DIRETO DO GRUPO</p>
+          <h2 id="achados-title" class="section-title">
+            Últimos <span class="text-accent-dark">achados do André</span>
+          </h2>
+        </div>
+
+        <div class="deals-board">
+          <div class="deals-board__topbar">
+            <div class="deals-board__brand">
+              <span class="status-square" aria-hidden="true"></span>
+              <strong>André Indica</strong>
+            </div>
+            <div class="deals-board__controls">
+              <span class="deals-board__time" id="feedTimestamp">Atualizando...</span>
+              <button type="button" class="btn btn-outline btn-xs" id="toggleFeedBtn" aria-pressed="false">
+                Pausar
+              </button>
+            </div>
+          </div>
+
+          <div class="deals-grid" id="dealsGrid">
+            <!-- Populated by script.js -->
+          </div>
+
+          <div class="deals-board__footer">
+            <a
+              href="https://andreindicatech.com.br/promos/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline deals-board__all"
+            >
+              Ver todas as ofertas no site ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section--canvas section--faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow">TRANSPARÊNCIA</p>
+          <h2 id="faq-title" class="section-title">Dúvidas frequentes</h2>
+          <p class="faq-intro__text">
+            Tudo o que você precisa saber antes de entrar nos canais do André Indica.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Qual grupo devo escolher?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Você pode escolher o grupo <strong>André Indica</strong> no <strong>WhatsApp</strong>
+                ou o grupo <strong>André Indica</strong> no <strong>Telegram</strong> — ambos
+                recebem os melhores achados, cupons e ofertas selecionados pelo André. Entre no
+                aplicativo que você mais usa no dia a dia (ou nos dois para não perder nenhuma oferta
+                relâmpago).
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Como funcionam as ofertas desta página?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Nossa equipe monitora preços e cupons nas principais lojas do Brasil (Amazon, Mercado
+                Livre, Shopee, AliExpress, Magalu, KaBuM! e Terabyte). Quando surge uma queda real
+                de preço ou cupom agressivo, enviamos primeiro nos grupos.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>É grátis mesmo?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Sim, 100% gratuito. Você não paga nada para entrar nem para permanecer nos grupos.
+                O projeto é mantido por comissões pagas pelas lojas parceiras quando você compra por
+                um link divulgado, sem nenhum acréscimo no valor do produto.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Meu número fica visível?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                No Telegram (canal oficial) e nas comunidades do WhatsApp, seu número não aparece para
+                outros participantes. Apenas os administradores gerenciam os envios, garantindo
+                privacidade e zero spam.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>O aplicativo não abriu. E agora?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>
+                Verifique se você está usando o navegador padrão do celular (Chrome ou Safari) em vez
+                do navegador interno de redes sociais. Caso esteja no computador, tenha o WhatsApp Web
+                ou Telegram Desktop instalado e conectado.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Chapter (Black Canvas) -->
+    <section class="bottom-cta-band" aria-labelledby="bottom-cta-title">
+      <div class="container">
+        <div class="bottom-cta-box">
+          <span class="corner-square corner-square--lg" aria-hidden="true"></span>
+          <span class="free-stamp">É GRÁTIS!</span>
+
+          <div class="bottom-cta-box__grid">
+            <div>
+              <p class="eyebrow eyebrow--dark">O próximo achado pode ser seu.</p>
+              <h2 id="bottom-cta-title" class="bottom-cta-box__title">
+                Entra no grupo.<br />
+                <span class="text-accent">O André te indica.</span>
+              </h2>
+              <p class="bottom-cta-box__subtitle">
+                Tecnologia, cupons e ofertas no seu celular.
+              </p>
+            </div>
+
+            <div class="bottom-cta-box__actions">
+              <a
+                href="https://chat.whatsapp.com/Jxjt68Mfr9J4tx1vIS82DD"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-lg"
+                data-group="geral"
+                data-channel="whatsapp"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.34 2.4 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"/>
+                </svg>
+                Entrar no WhatsApp
+              </a>
+              <a
+                href="https://t.me/Nitro_Tech_1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-on-dark btn-lg"
+                data-group="geral"
+                data-channel="telegram"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                </svg>
+                Prefiro Telegram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section (Black Canvas) -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#topo" class="brand-logo" aria-label="André Indica">
+          <span class="brand-logo__mark" aria-hidden="true">
+            <span class="brand-logo__square"></span>
+          </span>
+          <span class="brand-logo__text">
+            <strong>ANDRÉ</strong><span>INDICA</span>
+          </span>
+        </a>
+
+        <nav class="footer-links" aria-label="Links institucionais">
+          <a href="https://andreindicatech.com.br/sobre/" target="_blank" rel="noopener noreferrer">Sobre o André Indica</a>
+          <a href="https://andreindicatech.com.br/termos-de-uso/" target="_blank" rel="noopener noreferrer">Política de afiliados</a>
+          <a href="https://andreindicatech.com.br/politica-de-privacidade/" target="_blank" rel="noopener noreferrer">Privacidade e cookies</a>
+          <a href="https://andreindicatech.com.br/termos-de-uso/" target="_blank" rel="noopener noreferrer">Termos de uso</a>
+          <a href="https://andreindicatech.com.br/contato/" target="_blank" rel="noopener noreferrer">Contato</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">
+          Podemos receber comissão pelos links, sem custo extra para você. Preço, cupom, frete e
+          estoque podem mudar. Confira as condições na loja.
+        </p>
+        <p class="footer-copyright">
+          © 2026 ANDRÉ INDICA — GRUPOS OFICIAIS ANDRÉ INDICA
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Group Redirect / Preview Modal -->
+  <div class="modal-backdrop" id="groupModal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <span class="corner-square" aria-hidden="true"></span>
+      <div class="modal-panel__header">
+        <p class="eyebrow" id="modalChannelTag">CANAL OFICIAL</p>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Fechar janela">
+          ✕
+        </button>
+      </div>
+      <h3 id="modalTitle" class="modal-panel__title">Entrar no grupo</h3>
+      <p id="modalDescription" class="modal-panel__desc">
+        Configure o link oficial deste grupo em <code>script.js</code> para direcionar seus visitantes
+        automaticamente.
+      </p>
+      <div class="modal-panel__actions">
+        <a href="#grupos" class="btn btn-primary" id="modalConfirmLink" target="_blank" rel="noopener noreferrer">
+          Abrir aplicativo
+        </a>
+        <button type="button" class="btn btn-outline" id="modalDismissBtn">
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
