@@ -3,6 +3,7 @@
    ========================================================================== */
 
 const PROMOS_PAGE_URL = 'https://andreindicatech.com.br/promos/';
+const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
 
 const GROUP_LINKS = {
   geral: {
@@ -134,7 +135,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileDrawer = document.getElementById('mobileDrawer');
   const dealsGrid = document.getElementById('dealsGrid');
   const filterTabs = document.querySelectorAll('.pill-tab');
-  const toggleFeedBtn = document.getElementById('toggleFeedBtn');
   const feedTimestamp = document.getElementById('feedTimestamp');
   const toastEl = document.getElementById('toast');
 
@@ -147,7 +147,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const modalDismissBtn = document.getElementById('modalDismissBtn');
 
   let activeFilter = 'todos';
-  let isFeedPaused = false;
   let toastTimeout = null;
   let currentDeals = FALLBACK_DEALS;
 
@@ -296,13 +295,12 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   async function loadLivePromos() {
-    if (isFeedPaused) return;
     let liveItems = [];
 
-    // 1) Tenta endpoint local /api/promos (server.py)
+    // 1) Tenta endpoint /api/promos (Vercel Serverless Function ou server.py local)
     if (window.location.protocol !== 'file:') {
       try {
-        const res = await fetch('/api/promos', { cache: 'no-store' });
+        const res = await fetch(`/api/promos?_=${Date.now()}`, { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
           if (data && Array.isArray(data.items) && data.items.length > 0) {
@@ -382,23 +380,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  if (toggleFeedBtn && feedTimestamp) {
-    setInterval(() => {
-      if (!isFeedPaused) {
-        loadLivePromos();
-      }
-    }, 60000);
-
-    toggleFeedBtn.addEventListener('click', () => {
-      isFeedPaused = !isFeedPaused;
-      toggleFeedBtn.textContent = isFeedPaused ? 'Retomar' : 'Pausar';
-      toggleFeedBtn.setAttribute('aria-pressed', String(isFeedPaused));
-      showToast(isFeedPaused ? 'Atualização do feed pausada.' : 'Atualização do feed retomada.');
-      if (!isFeedPaused) {
-        loadLivePromos();
-      }
-    });
-  }
+  setInterval(loadLivePromos, REFRESH_INTERVAL_MS);
 
   const faqButtons = document.querySelectorAll('.faq-question');
   faqButtons.forEach((btn) => {
